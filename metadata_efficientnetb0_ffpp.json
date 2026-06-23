@@ -1,0 +1,15 @@
+{
+    "model": "EfficientNetB0",
+    "dataset": "adham7elmy/faceforencispp-extracted-frames",
+    "img_size": [
+        224,
+        224
+    ],
+    "batch_size": 32,
+    "class_names": [
+        "fake",
+        "real"
+    ],
+    "final_threshold": 0.7,
+    "split": "70% train, 15% validation, 15% test"
+}
