@@ -51,7 +51,7 @@ try:
     model, metadata = load_model_and_metadata()
     class_names = metadata["class_names"]
     img_size = tuple(metadata["img_size"])
-    threshold = float(metadata.get("best_threshold_by_f1", 0.5))
+    threshold = float(metadata.get("best_threshold_by_f1", 0.78))
 except Exception as e:
     st.error(f"Gagal memuat model/metadata: {e}")
     st.stop()
